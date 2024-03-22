@@ -59,10 +59,10 @@ This structured approach ensures efficient management of economic activities fro
 
 ## Questions for Further Exploration
 
-- How can intents enhance the matching process for resources, agents, projects, and proposals?
-- How do commitments and intents interact to ensure the network's economic flow?
-- How can projects and organizations negotiate agreements using intents, requests, and offers?
-- Can intents target specific skills or categories to express special interest or project preferences?
-- How can hREA manage the governance and administration of the network?
-- How to distinguish between Categories and Skills Resource Specifications?
-- How can Projects' deliverable Resources be expressed as proposals, intents, and commitments?
+- How can intents enhance the matching process for resources, agents, projects, and proposals? I think we would use intents (the primary intent of each proposal) to do the matching, nothing else is needed. Each primary intent knows the agent making the offer or request.  It also knows the resource specification, and the classifications (categories; and do we need multiple resource specifications for skills?).  So it would match on category and resource specification basically.
+- How do commitments and intents interact to ensure the network's economic flow?  A commitment "satisfies" an intent.  So if we want to (but we don't have to) record the commitment(s), we would create that relationship.  And at the same time, the user could mark the intent "finished" if the commitment fully satisfies the intent and they don't want it published any more.
+- How can projects and organizations negotiate agreements using intents, requests, and offers? If there are 2 (or more) related commitments that satisfy intents (usually a primary and a reciprocal one, like you will work for 6 months and I will pay you $50/hour in reciprocity for your work), then those are tied together by an agreement.  (I don't know how much of this should be in the app.)  The other part of your question might be do we support the communication around coming to an agreement.  That isn't in hREA, but could be a separate chat app that we could integrate, or could be done outside the app thru email etc.
+- Can intents target specific skills or categories to express special interest or project preferences?  Yes, they almost always would do that, either or both.
+- How can hREA manage the governance and administration of the network? hREA doesn't include permissions itself, but they can be added based on agent relationship roles, if we implement that part.
+- How to distinguish between Categories and Skills Resource Specifications? If people will list only one skill per intent/proposal, then the skill is a resource specification (Intent.resourceConformsTo), and the categories are classifications (Intent.resourceClassifiedAs)
+- How can Projects' deliverable Resources be expressed as proposals, intents, and commitments? This might depend on what a project is in hREA, and if the deliverable is promised by the developer, or if the deliverable is the output, which will be delivered by the whole team.  But generally a deliverable is a commitment that references a resource specification for the deliverable.  Then when it is delivered, there is an economic event that fulfills that commitment and creates an economic resource that conforms to the resource specification.
