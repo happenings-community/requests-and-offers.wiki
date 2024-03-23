@@ -73,3 +73,8 @@ This structured approach ensures efficient management of economic activities fro
 - How can hREA manage the governance and administration of the network? [Lynn] hREA doesn't include permissions itself, but they can be added based on agent relationship roles, if we implement that part.
 - How to distinguish between Categories and Skills Resource Specifications? [Lynn] If people will list only one skill per intent/proposal, then the skill is a resource specification (Intent.resourceConformsTo), and the categories are classifications (Intent.resourceClassifiedAs)
 - How can Projects' deliverable Resources be expressed as proposals, intents, and commitments? [Lynn] This might depend on what a project is in hREA, and if the deliverable is promised by the developer, or if the deliverable is the output, which will be delivered by the whole team.  But generally a deliverable is a commitment that references a resource specification for the deliverable.  Then when it is delivered, there is an economic event that fulfills that commitment and creates an economic resource that conforms to the resource specification.
+
+## Diagrams
+
+![offers-reqs-mvp](https://github.com/Happening-Community/requests-and-offers/assets/3776081/ec3b9d25-f3c5-44f2-89de-48925e3c52a9)
+
