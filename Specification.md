@@ -24,9 +24,9 @@ This application is specifically tailored for the participants in the Holochain 
 - **Profile Linking**: Profiles can be linked to organizations, requests, offers, and projects.
 - **Custom Holochain Zome**: A custom zome for managing user profiles within the application.
 
-### 4.1.1 AgentProfile Entity
+### 4.1.1 Profile Entity
 
-The `AgentProfile` entity represents the profile of an agent within the hAppenings.community. An agent can be a single user or a device associated with a user, allowing for the sharing of profiles across multiple devices. This entity includes various fields to capture essential information about the agent, facilitating personalized experiences and targeted interactions within the community.
+The `Profile` entity represents the profile of an agent within the hAppenings.community. An agent can be a single user or a device associated with a user, allowing for the sharing of profiles across multiple devices. This entity includes various fields to capture essential information about the agent, facilitating personalized experiences and targeted interactions within the community.
 
 ##### 4.1.1.1 Fields
 
@@ -61,13 +61,12 @@ The `AgentProfile` entity represents the profile of an agent within the hAppenin
   - **Type**: `String`
   - **Validation**: Optional, but recommended for community engagement and networking.
 
-This detailed specification of the `AgentProfile` entity ensures that all stakeholders have a clear understanding of the data model, its requirements, and the validation rules that govern its use. This clarity is essential for the successful development and implementation of the application.
+This detailed specification of the `Profile` entity ensures that all stakeholders have a clear understanding of the data model, its requirements, and the validation rules that govern its use. This clarity is essential for the successful development and implementation of the application.
 
 ### 4.2 Projects and Organizations
 
 - **Project and Organization Creation**: Users can create projects and organizations, with projects owned by organizations. Projects have specific requirements and status.
-
-![Project status](https://github.com/Happening-Community/requests-and-offers/raw/main/documentation/images/project-status.png)
+![Project status](images/project-status.png)
 - **Team Members**: Projects and organizations can include team members, which are agent profiles.
 - **External Repository Linking**: Projects and organizations can be linked to external repositories.
 
@@ -87,9 +86,8 @@ This detailed specification of the `AgentProfile` entity ensures that all stakeh
 
 - **Skills**: Users can create skills, which are used to filter agents profiles, requests and offers.
 - **Categories**: Administrators can create categories, which are used to organize projects, requests and offers.
-
-![Types of project](https://github.com/Happening-Community/requests-and-offers/raw/main/documentation/images/types-of-projects.png)
-![Types of support requested](https://github.com/Happening-Community/requests-and-offers/raw/main/documentation/images/types-of-support-requested.png)
+![Types of project](images/types-of-projects.png)
+![Types of support requested](images/types-of-support-requested.png)
 
 ### 4.5 Search Functionality
 
