@@ -29,6 +29,7 @@ This structured approach ensures efficient management of economic activities fro
 - **Mapping**: Skills are classified as resources in hREA, enabling their tracking and management. They are associated with user profiles, projects, requests, and offers.
 - **[Lynn]** Skills are Resource Specifications.  I think they should probably be associated only with requests and offers, the others would be some kind of duplication.
 - **[Sacha]** Okay, I'll correct it in the new version. Are profiles still associated with user skills?
+- **[Lynn]** In hREA, this is done through offers (Intents), instead of a direct association.  But let's discuss and make sure that is the best way.
 
 ### Categories
 
