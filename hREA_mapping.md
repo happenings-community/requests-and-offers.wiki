@@ -12,6 +12,8 @@ This structured approach ensures efficient management of economic activities fro
 
 **[Sacha]** Based on the diagram at the bottom of the page, I suggest this new sequence: `Commitment` satisfies `Intent`, `Economic event` fills `Commitment` or sastifies `Intent`.
 
+**[Lynn]** What is Flux, and what are you using it for in the app?
+
 ## Core Features Mapping
 
 ### User Profiles
@@ -38,7 +40,7 @@ This structured approach ensures efficient management of economic activities fro
 
 - **hREA Concept**: Resource Specification
 - **Mapping**: Projects are considered Resource Specifications in hREA, representing one or many deliverable resources.
-- **[Lynn]** Projects will be either Organizations or Plans in hREA.  A Plan has deliverables.  But Plans might over-complexify things, not sure.  I'd like to look at examples and better understand what projects are.
+- **[Lynn]** Projects will be either Organizations or Plans in hREA.  A Plan has deliverables.  But Plans might over-complexify things, not sure.  I'd like to look at examples and better understand what projects are.  Let's all discuss this some more.
 
 ### Organizations
 
@@ -58,6 +60,7 @@ This structured approach ensures efficient management of economic activities fro
 - **Mapping**: Administrator and moderation functionalities map to hREA's Governance capabilities, allowing for the management of network economic activities and policy enforcement.
 - **[Lynn]** I don't think hREA has anything for permissions.  Could be done by roles (like administrator or moderator).
 - **[Sacha]** I know Holochain has a `capability token` feature to manage zome call permissions. We could use it in a custom administration zome in addition to hREA roles.
+- **[Lynn]** Yes, let's use what holochain uses, and adapt hREA to that in the simplest way so it doesn't duplicate anything.
 
 ### Search Functionality
 
@@ -65,6 +68,7 @@ This structured approach ensures efficient management of economic activities fro
 - **Mapping**: The search functionality leverages hREA's GraphQL querying capabilities, enabling efficient searching of resources, agents, projects, and proposals within the network.
 - **[Lynn]** Do we need search on anything besides offers and requests?  (Forgive me if I don't remember the original requirements well enough.)
 - **[Sacha]** In the specification file, the search functionality is quite comprehensive. It allows the user to search by name, skills, project, organization or categories, and should display anything related to the filtered fields. For the MVP, we can start with something more basic, but ideally I think we should have the most comprehensive search function possible to optimize the matching process.
+- **[Lynn]** Agree, we want to satisfy all the requirements.  Let's see if everything we need is in the offers/requests, or can be found through the offers/requests, and if that is simpler to code or not.  Also I have some questions on the UX in this regard, as hREA has the ability for agents to keep "intents" for themselves, and publish those out as offers/requests ("proposals") as needed, at different times, different reciprocity, etc.  So I wonder if we want to make use of that, or not, it might just add complexity for not that much user benefit, let's discuss.
 
 ## Intents and Commitments
 
