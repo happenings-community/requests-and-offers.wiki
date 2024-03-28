@@ -14,6 +14,8 @@ This structured approach ensures efficient management of economic activities fro
 
 **[Lynn]** What is Flux, and what are you using it for in the app?
 
+**[Sacha]** By flux, I meant the hREA base logic, for having an idea of how the core concepts works together. I should rename this section into something like `Base hREA model`.
+
 ## Core Features Mapping
 
 ### User Profiles
@@ -23,6 +25,7 @@ This structured approach ensures efficient management of economic activities fro
 - **[Lynn]** Agent relationship just link agents to other agents. The requests and offers links to agents are already in hREA.
 - **[Sacha]** Ok, I'll clean it it the new version of the documentation.
 - **[Mar 27 mtg]** Let's discuss the way holochain does its permissions (object capabilities etc.), and see how that fits with agent relationships.  We'll want to lean towards the holochain permissions as much as possible.
+- **[Sacha]** Okay, let's talk about it at the next meeting. In the meantime, here's the official documentation about [calls and capabilities] (https://developer.holochain.org/concepts/8_calls_capabilities/).
 
 ### Skills
 
@@ -44,6 +47,7 @@ This structured approach ensures efficient management of economic activities fro
 - **Mapping**: Projects are considered Resource Specifications in hREA, representing one or many deliverable resources.
 - **[Lynn]** Projects will be either Organizations or Plans in hREA.  A Plan has deliverables.  But Plans might over-complexify things, not sure.  I'd like to look at examples and better understand what projects are.  Let's all discuss this some more.
 - **[Mar 27 mtg]** Projects will be Organizations (classifiedAs a Project).  Projects can have members, just like Organizations.  Projects will be managed by an Organization.  We may need resource created etc. later, depending on where the app goes beyond the offers/requests/matching.
+- **[Sacha]** The Holochain's capabilities tokens will surely be usefull for managing the authorizations for managing Projects and Organizations.
 
 ### Organizations
 
@@ -57,6 +61,7 @@ This structured approach ensures efficient management of economic activities fro
 - **hREA Concept**: Proposals
 - **Mapping**: Requests and offers are treated as Proposals in hREA, facilitating their tracking and management as proposals within the network.
 - **[Mar 27 mtg]** There will only one Intent ("buy nothing" philosophy).  We will merge the Intent and Proposal for the UX, to keep things simple.
+- **[Sacha]** Ok, for the MVP we can use only `intents` and then we can see how to make the system more precise.
 
 ### Administrator and Moderation Functionalities
 
@@ -74,6 +79,7 @@ This structured approach ensures efficient management of economic activities fro
 - **[Sacha]** In the specification file, the search functionality is quite comprehensive. It allows the user to search by name, skills, project, organization or categories, and should display anything related to the filtered fields. For the MVP, we can start with something more basic, but ideally I think we should have the most comprehensive search function possible to optimize the matching process.
 - **[Lynn]** Agree, we want to satisfy all the requirements.  Let's see if everything we need is in the offers/requests, or can be found through the offers/requests, and if that is simpler to code or not.  Also I have some questions on the UX in this regard, as hREA has the ability for agents to keep "intents" for themselves, and publish those out as offers/requests ("proposals") as needed, at different times, different reciprocity, etc.  So I wonder if we want to make use of that, or not, it might just add complexity for not that much user benefit, let's discuss.
 - **[Mar 27 mtg]** There may be different search on different pages, we will see.  I think I understood that if a project or organization is returned, it would also return the open offers/requests.  I think that once the pages for organizations, projects, offers, requests are done, we could address search more carefully.
+- **[Sacha]** Regarding private intentions, I think it could be useful to "bookmark" users' interests. Users could save skills, projects, organizations, requests and offers that interest them and access them privately (and publish some of them too?). I think this could be a whole new feature, in addition to the search functionality. Maybe we should save that for after the MVP if Sam and Anita find the idea interesting.
 
 ## Intents and Commitments
 
