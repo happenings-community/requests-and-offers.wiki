@@ -64,6 +64,7 @@ This structured approach ensures efficient management of economic activities fro
 - **[Mar 27 mtg]** There will only one Intent ("buy nothing" philosophy).  We will merge the Intent and Proposal for the UX, to keep things simple.
 - **[Sacha]** Ok, for the MVP we can use only `intents` and then we can see how to make the system more precise.
 - **[Lynn]** I think one Proposal and one `publishes` Intent, which will show as one form (modal or whatever) to create or modify it.  But we'll find out when we have the exact fields, maybe we can use just Intent.  Reminds me, Valueflows has simplified the model in that area, maybe we want to update hREA?  Or maybe not, we'll have to coordinate with Carbon Farm Network if we do that.
+- **[Lynn]** I was looking at the older mapping document, and there is not that much that is needed that is in Proposal, so you could be right, maybe we just use Intent, and use the `finished` flag to end-date it?  Let's get all the fields needed into the spec and see what we actually need in hREA.  Another thing I noticed is that in that older doc there is "currency offered", which does indicate some piece of a reciprocal intent.  More discussion needed to finalize these requirements.
 
 ### Administrator and Moderation Functionalities
 
