@@ -55,6 +55,7 @@ This structured approach ensures efficient management of economic activities fro
 - **Mapping**: Organizations map to Organization agents in hREA, enabling their tracking and management. As for the user profiles, a custom organization zome is used within the application for managing organization relationships with resources, projects, and proposals.
 - **[Lynn]** I'm not sure we need a custom organization zome, there should be one already. But if we decide projects are agents, then yes, we'll want something new for agent relationships, although I hope it could be in the same zome (?).
 - **[Sacha]** Yes, it's possible in the same zome. Zomes are modules. If we think of organizations as agents with an organization profile, it would make sense to do it in the `profile` zome. It would simply be another type of entry.
+- **[Lynn]** I need to get more clear on profiles.  Organizations won't have credentials / public keys or anything like that.  Do you think of the profile as a person (who can multiple credentials on multiple devices) or is a profile the pubkey on one device?  Or can a profile be an organization, and basically is the same as an REA Agent?  I did not think of profile being an organization, but my understanding is based on very old conversations.
 
 ### Requests and Offers
 
@@ -62,6 +63,7 @@ This structured approach ensures efficient management of economic activities fro
 - **Mapping**: Requests and offers are treated as Proposals in hREA, facilitating their tracking and management as proposals within the network.
 - **[Mar 27 mtg]** There will only one Intent ("buy nothing" philosophy).  We will merge the Intent and Proposal for the UX, to keep things simple.
 - **[Sacha]** Ok, for the MVP we can use only `intents` and then we can see how to make the system more precise.
+- **[Lynn]** I think one Proposal and one `publishes` Intent, which will show as one form (modal or whatever) to create or modify it.  But we'll find out when we have the exact fields, maybe we can use just Intent.  Reminds me, Valueflows has simplified the model in that area, maybe we want to update hREA?  Or maybe not, we'll have to coordinate with Carbon Farm Network if we do that.
 
 ### Administrator and Moderation Functionalities
 
